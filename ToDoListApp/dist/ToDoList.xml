@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch4jConfig>
+  <dontWrapJar>false</dontWrapJar>
+  <headerType>gui</headerType>
+  <jar>C:\Users\404 Not Found\Documents\NetBeansProjects\ToDoListApp\dist\ToDoListApp.jar</jar>
+  <outfile>C:\Users\404 Not Found\Documents\NetBeansProjects\ToDoListApp\dist\ToDoListApp.exe</outfile>
+  <errTitle></errTitle>
+  <cmdLine></cmdLine>
+  <chdir>.</chdir>
+  <priority>normal</priority>
+  <downloadUrl></downloadUrl>
+  <supportUrl></supportUrl>
+  <stayAlive>false</stayAlive>
+  <restartOnCrash>false</restartOnCrash>
+  <manifest></manifest>
+  <icon></icon>
+  <classPath>
+    <mainClass>ToDoList.ToDoList</mainClass>
+    <cp>lib/mysql-connector-j-9.3.0.jar</cp>
+    <cp>lib/mysql-connector-j-9.3.0.jar</cp>
+    <cp>lib/itextpdf-5.5.13-javadoc.jar</cp>
+    <cp>lib/itextpdf-5.5.13.jar</cp>
+    <cp>lib/flatlaf-3.6.jar</cp>
+    <cp>lib/flatlaf-3.2.5.jar</cp>
+  </classPath>
+  <jre>
+    <path>%JAVA_HOME%;%PATH%</path>
+    <requiresJdk>false</requiresJdk>
+    <requires64Bit>false</requires64Bit>
+    <minVersion></minVersion>
+    <maxVersion></maxVersion>
+  </jre>
+</launch4jConfig>

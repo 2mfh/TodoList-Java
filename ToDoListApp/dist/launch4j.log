@@ -1,0 +1,27 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\404 Not Found\Documents\NetBeansProjects\ToDoListApp\dist\ToDoListApp.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\404 Not Found\Documents\NetBeansProjects\ToDoListApp\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Java\jdk-24
+Substitute:	PATH = C:\Program Files\Java\jdk-24\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Users\404 Not Found\AppData\Local\Microsoft\WindowsApps;C:\Users\404 Not Found\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\404 Not Found\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\404 Not Found\AppData\Roaming\npm;C:\Program Files\Java\jdk-24\bin
+JRE paths:	C:\Program Files\Java\jdk-24;C:\Program Files\Java\jdk-24\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\System32;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Users\404 Not Found\AppData\Local\Microsoft\WindowsApps;C:\Users\404 Not Found\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\404 Not Found\AppData\Local\Microsoft\WinGet\Packages\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\404 Not Found\AppData\Roaming\npm;C:\Program Files\Java\jdk-24\bin
+Check launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe (OK)
+Version string: 1.024.000_001 / 64-Bit (OK)
+Main class:	ToDoList.ToDoList
+Add classpath:	lib\mysql-connector-j-9.3.0.jar
+Add classpath:	lib\mysql-connector-j-9.3.0.jar
+Add classpath:	lib\itextpdf-5.5.13-javadoc.jar
+Add classpath:	lib\itextpdf-5.5.13.jar
+Add classpath:	lib\flatlaf-3.6.jar
+Add classpath:	lib\flatlaf-3.2.5.jar
+Launcher:	C:\Program Files\Java\jdk-24\bin\javaw.exe
+Launcher args:	-classpath "C:\Users\404 Not Found\Documents\NetBeansProjects\ToDoListApp\dist\ToDoListApp.exe;lib\mysql-connector-j-9.3.0.jar;lib\mysql-connector-j-9.3.0.jar;lib\itextpdf-5.5.13-javadoc.jar;lib\itextpdf-5.5.13.jar;lib\flatlaf-3.6.jar;lib\flatlaf-3.2.5.jar" ToDoList.ToDoList
+Args length:	275/32768 chars
+Exit code:	0
